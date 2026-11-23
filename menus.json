@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-17T17:17:54.802062",
-  "week": "KW 47",
+  "updated": "2026-11-23T19:25:49.893846",
+  "week": "KW 48",
   "restaurants": [
     {
       "id": "ottakringer-stubn",
@@ -17,7 +17,7 @@
           "day": "Dienstag",
           "items": [
             {
-              "name": "Augsburger mit Dillfisolen und Rösti",
+              "name": "Putengeschnetzeltes mit Reis",
               "price": null
             },
             {
@@ -29,7 +29,7 @@
               "price": null
             },
             {
-              "name": "Reisfleisch mit grünem Salat",
+              "name": "Krenfleisch mit Wurzelgemüse und Kartoffeln",
               "price": null
             },
             {
@@ -41,7 +41,7 @@
               "price": null
             },
             {
-              "name": "Fleischpalatschinken mit Käsesauce",
+              "name": "Schinkenfleckerl mit grünem Salat",
               "price": null
             },
             {
@@ -68,14 +68,14 @@
       "address": "Thaliastraße 125A, 1160 Wien",
       "phone": "+43 1 3692286",
       "price_note": "Hauptspeise 9,80 € · mit Suppe 10,80 €",
-      "week_label": "UNSERE MITTAGSTELLER vom 16.11. bis 20.11.2026",
+      "week_label": "UNSERE MITTAGSTELLER vom 23.11. bis 27.11.2026",
       "menu_image": null,
       "days": [
         {
           "day": "Montag",
           "items": [
             {
-              "name": "Knoblauchkotelette mit Bratkartoffel",
+              "name": "Szegediner Gulasch mit Salzerdäpfel",
               "price": null
             },
             {
@@ -83,7 +83,7 @@
               "price": null
             },
             {
-              "name": "Hausgemachte Erdäpfelpuffer mit Knoblauchsauce",
+              "name": "Eiernockerl mit grünem Salat",
               "price": null
             }
           ]
@@ -92,7 +92,7 @@
           "day": "Dienstag",
           "items": [
             {
-              "name": "Faschierter Braten mit Erdäpfelpürree und Röstzwiebel",
+              "name": "Gekochtes Rindfleisch mit Dillfisolen und Erdäpfelschmarr‘n",
               "price": null
             },
             {
@@ -100,7 +100,7 @@
               "price": null
             },
             {
-              "name": "Gebackener Karfiol mit Sauce Tartare",
+              "name": "Gebackener Emmentaler mit Sauce Tartare und Preiselbeeren",
               "price": null
             }
           ]
@@ -109,7 +109,7 @@
           "day": "Mittwoch",
           "items": [
             {
-              "name": "Gebackener Schweinslungenbraten mit Petersilerdäpfel",
+              "name": "Gebackenes Surschnitzerl mit Petersilerdäpfel",
               "price": null
             },
             {
@@ -117,7 +117,7 @@
               "price": null
             },
             {
-              "name": "Rote-Rüben-Gnocci in Käsesauce",
+              "name": "Erdäpfel-Spinat-Strudel mit warmer Kräuter-Rahm-Sauce",
               "price": null
             }
           ]
@@ -126,7 +126,7 @@
           "day": "Donnerstag",
           "items": [
             {
-              "name": "Geselchtes mit Rahmlinsen und Serviettenknödel",
+              "name": "Chili con Carne mit Hausbrot",
               "price": null
             },
             {
@@ -134,7 +134,7 @@
               "price": null
             },
             {
-              "name": "Mohnnudel mit Apfelmus",
+              "name": "Grießschmarr’n mit Apfelmus",
               "price": null
             }
           ]
@@ -158,7 +158,7 @@
       "address": "Lienfeldergasse 35, 1160 Wien",
       "phone": "+43 1 4861455",
       "price_note": null,
-      "week_label": "Der Menüplan für 18. bis 20. November",
+      "week_label": "Der Menüplan für 25. bis 27. November",
       "menu_image": null,
       "days": [
         {
@@ -169,7 +169,7 @@
               "price": null
             },
             {
-              "name": "Gebackenes Hühnerschnitzel mit gemischtem Salat",
+              "name": "Hühnerbrust in pikanter Champignon-Specksauce mit Bratkartoffeln",
               "price": "13.50 €"
             }
           ]
@@ -182,7 +182,7 @@
               "price": null
             },
             {
-              "name": "Spaghetti in Tomaten-Fleischsauce mit grünem Salat",
+              "name": "Reisfleisch mit Jägersalat",
               "price": "13.50 €"
             }
           ]
@@ -203,7 +203,7 @@
               "price": null
             },
             {
-              "name": "Apfel-Reisauflauf mit Zimtzucker",
+              "name": "Krautfleckerl",
               "price": "13.50 €"
             }
           ]
@@ -218,45 +218,9 @@
       "address": "Rankgasse 25, 1160 Wien",
       "phone": "+43 1 493 91 84",
       "price_note": null,
-      "week_label": "KW 47",
+      "week_label": "KW 48",
       "menu_image": null,
       "days": [
-        {
-          "day": "Montag",
-          "items": [
-            {
-              "name": "Blunzn G’röstl mit Sauerkraut",
-              "price": "8.90 €"
-            }
-          ]
-        },
-        {
-          "day": "Dienstag",
-          "items": [
-            {
-              "name": "Kalbs-Gulasch mit hausgemachten Löffelnockerln",
-              "price": "10.90 €"
-            }
-          ]
-        },
-        {
-          "day": "Mittwoch",
-          "items": [
-            {
-              "name": "% gefülltes Brathuhn mit Semmelfiille und grünem Salat",
-              "price": "9.90 €"
-            }
-          ]
-        },
-        {
-          "day": "Donnerstag",
-          "items": [
-            {
-              "name": "Geschmorte Rindsroulade mit Teigspiralen und Saft",
-              "price": "11.90 €"
-            }
-          ]
-        },
         {
           "day": "Freitag",
           "items": [
@@ -284,15 +248,11 @@
           "day": "Montag",
           "items": [
             {
-              "name": "Spinatcremesuppe mit Croütons",
+              "name": "Rindssuppe mit Nudeln",
               "price": null
             },
             {
-              "name": "Gebackene Hühnerfilets auf gemischtem Salat",
-              "price": null
-            },
-            {
-              "name": "A,C,1L,G,M,0",
+              "name": "Gebratene Hühnerkeule mit Risipisi",
               "price": "12.50 €"
             }
           ]
@@ -301,12 +261,12 @@
           "day": "Dienstag",
           "items": [
             {
-              "name": "Rote Rüben-Kartoffelsuppe",
+              "name": "Hühner-Suppentopf",
               "price": null
             },
             {
-              "name": "Reisfleisch mit Krautsalat",
-              "price": null
+              "name": "Krautfleckerl mit Blattsalat",
+              "price": "12.50 €"
             }
           ]
         },
@@ -326,7 +286,7 @@
               "price": "14.80 €"
             },
             {
-              "name": "Kalbsschnitzel * jeweils mit Erdäpfel-Vogerlsalat",
+              "name": "Kalbsschnitzel * jeweils mit Erdapfel-Vogerlsalat",
               "price": "19.50 €"
             }
           ]
@@ -335,11 +295,15 @@
           "day": "Donnerstag",
           "items": [
             {
-              "name": "Klare Gemüsesuppe mit Nudeln",
+              "name": "Karfiolcremesuppe mit Erdapfel",
               "price": null
             },
             {
-              "name": "Steirisches Wurzelflesich mit Salzkartoffeln",
+              "name": "Gekochtes Rindfleisch mit Semmelkren",
+              "price": null
+            },
+            {
+              "name": "AGLO",
               "price": "12.50 €"
             }
           ]
@@ -348,11 +312,15 @@
           "day": "Freitag",
           "items": [
             {
-              "name": "Karottencremesuppe mit Croütons",
+              "name": "Französische Zwiebelsuppe mit Käsetoast",
               "price": null
             },
             {
-              "name": "Gebackener Seelachs mit Erdäpfel-Vogerlsalat",
+              "name": "AGLO",
+              "price": null
+            },
+            {
+              "name": "Gebackenes Rotbarschfilet mit Erdäpfel-Vogerlsalat",
               "price": "13.50 €"
             }
           ]
