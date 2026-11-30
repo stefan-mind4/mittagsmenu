@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-24T19:16:39.046674",
-  "week": "KW 48",
+  "updated": "2026-11-30T20:28:11.828826",
+  "week": "KW 49",
   "restaurants": [
     {
       "id": "ottakringer-stubn",
@@ -17,7 +17,7 @@
           "day": "Dienstag",
           "items": [
             {
-              "name": "Putengeschnetzeltes mit Reis",
+              "name": "Surbraten mit Weinkraut und Kartoffelknödel",
               "price": null
             },
             {
@@ -29,7 +29,7 @@
               "price": null
             },
             {
-              "name": "Krenfleisch mit Wurzelgemüse und Kartoffeln",
+              "name": "Chili con Carne mit Fladenbrot",
               "price": null
             },
             {
@@ -41,7 +41,7 @@
               "price": null
             },
             {
-              "name": "Schinkenfleckerl mit grünem Salat",
+              "name": "Geröstete Leber mit Kartoffeln",
               "price": null
             },
             {
@@ -68,14 +68,14 @@
       "address": "Thaliastraße 125A, 1160 Wien",
       "phone": "+43 1 3692286",
       "price_note": "Hauptspeise 9,80 € · mit Suppe 10,80 €",
-      "week_label": "UNSERE MITTAGSTELLER vom 23.11. bis 27.11.2026",
+      "week_label": "UNSERE MITTAGSTELLER vom 30.11. bis 4.12.2026",
       "menu_image": null,
       "days": [
         {
           "day": "Montag",
           "items": [
             {
-              "name": "Szegediner Gulasch mit Salzerdäpfel",
+              "name": "Rahm-Rindsbraten mit Erdäpfelknödel",
               "price": null
             },
             {
@@ -83,7 +83,7 @@
               "price": null
             },
             {
-              "name": "Eiernockerl mit grünem Salat",
+              "name": "Gemüsegröst’l mit Schafskäse und Spiegelei",
               "price": null
             }
           ]
@@ -92,7 +92,7 @@
           "day": "Dienstag",
           "items": [
             {
-              "name": "Gekochtes Rindfleisch mit Dillfisolen und Erdäpfelschmarr‘n",
+              "name": "Spare Ribs mit Braterdäpfel und Knoblauchsauce",
               "price": null
             },
             {
@@ -100,7 +100,7 @@
               "price": null
             },
             {
-              "name": "Gebackener Emmentaler mit Sauce Tartare und Preiselbeeren",
+              "name": "Käsespätzle mit Röstzwiebel",
               "price": null
             }
           ]
@@ -109,7 +109,7 @@
           "day": "Mittwoch",
           "items": [
             {
-              "name": "Gebackenes Surschnitzerl mit Petersilerdäpfel",
+              "name": "Gebackenes Schweinsschnitzerl mit Petersilerdäpfel",
               "price": null
             },
             {
@@ -117,7 +117,7 @@
               "price": null
             },
             {
-              "name": "Erdäpfel-Spinat-Strudel mit warmer Kräuter-Rahm-Sauce",
+              "name": "Geröstete Knödel mit Ei und Rote-Rüben-Salat",
               "price": null
             }
           ]
@@ -126,7 +126,7 @@
           "day": "Donnerstag",
           "items": [
             {
-              "name": "Chili con Carne mit Hausbrot",
+              "name": "Hascheehörnchen mit Blattsalat",
               "price": null
             },
             {
@@ -134,7 +134,7 @@
               "price": null
             },
             {
-              "name": "Grießschmarr’n mit Apfelmus",
+              "name": "Kaiserschmarr’n mit Zwetschkenröster",
               "price": null
             }
           ]
@@ -158,7 +158,7 @@
       "address": "Lienfeldergasse 35, 1160 Wien",
       "phone": "+43 1 4861455",
       "price_note": null,
-      "week_label": "Der Menüplan für 25. bis 27. November",
+      "week_label": "Der Menüplan für 2. bis 4. Dezember",
       "menu_image": null,
       "days": [
         {
@@ -169,7 +169,7 @@
               "price": null
             },
             {
-              "name": "Hühnerbrust in pikanter Champignon-Specksauce mit Bratkartoffeln",
+              "name": "Gebackenes Surschnitzel mit gemischtem Salat",
               "price": "13.50 €"
             }
           ]
@@ -182,7 +182,7 @@
               "price": null
             },
             {
-              "name": "Reisfleisch mit Jägersalat",
+              "name": "Halbes Brathendl mit Reis",
               "price": "13.50 €"
             }
           ]
@@ -203,7 +203,7 @@
               "price": null
             },
             {
-              "name": "Krautfleckerl",
+              "name": "Buchteln mit Vanillesauce",
               "price": "13.50 €"
             }
           ]
@@ -218,7 +218,7 @@
       "address": "Rankgasse 25, 1160 Wien",
       "phone": "+43 1 493 91 84",
       "price_note": null,
-      "week_label": "KW 48",
+      "week_label": "KW 49",
       "menu_image": null,
       "days": [
         {
@@ -248,11 +248,11 @@
           "day": "Montag",
           "items": [
             {
-              "name": "Rindssuppe mit Nudeln",
+              "name": "Kürbiscremesuppe mit Croütons",
               "price": null
             },
             {
-              "name": "Gebratene Hühnerkeule mit Risipisi",
+              "name": "Natur Cordon Bleu vom Schwein mit Butterreis",
               "price": "12.50 €"
             }
           ]
@@ -261,11 +261,11 @@
           "day": "Dienstag",
           "items": [
             {
-              "name": "Hühner-Suppentopf",
+              "name": "Ganslfleischsuppe",
               "price": null
             },
             {
-              "name": "Krautfleckerl mit Blattsalat",
+              "name": "Tiroler Gröstl mit Krautsalat",
               "price": "12.50 €"
             }
           ]
@@ -295,15 +295,11 @@
           "day": "Donnerstag",
           "items": [
             {
-              "name": "Karfiolcremesuppe mit Erdapfel",
+              "name": "Fritattensuppe",
               "price": null
             },
             {
-              "name": "Gekochtes Rindfleisch mit Semmelkren",
-              "price": null
-            },
-            {
-              "name": "AGLO",
+              "name": "Geselchter Schopfbraten mit Erdepfelpürree und Röstzwiebel",
               "price": "12.50 €"
             }
           ]
@@ -312,15 +308,11 @@
           "day": "Freitag",
           "items": [
             {
-              "name": "Französische Zwiebelsuppe mit Käsetoast",
+              "name": "Minestrone mit Nudeln",
               "price": null
             },
             {
-              "name": "AGLO",
-              "price": null
-            },
-            {
-              "name": "Gebackenes Rotbarschfilet mit Erdäpfel-Vogerlsalat",
+              "name": "Gebackener Seelachs mit Erdäpfel-Vogerlsalat",
               "price": "13.50 €"
             }
           ]
